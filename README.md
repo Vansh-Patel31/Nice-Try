@@ -29,7 +29,7 @@ The tests exhaustively explore human responses, verify that no player win is pos
 
 ## Credits
 
-Made by **Flick** · [GitHub](https://github.com/Vansh-Patel31/Nice-Try)
+Made by **Vansh** · [GitHub](https://github.com/Vansh-Patel31/Nice-Try)
 
 ## License
 
